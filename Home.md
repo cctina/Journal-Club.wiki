@@ -16,11 +16,11 @@ Every Sunday ([Timezone Converter](https://www.timeanddate.com/worldclock/conver
 
 ## Schedule
 
-| Date (PDT)                  |     Presenter     |
-|:---------------------------:|:------------------|
-| 2020-10-18                  | Jason Horng       |
-| 2020-11-01 (Japan +1d 1:00) | Yen-Yung Chang    |
-| 2020-11-15                  | Ted Chang         |
-| 2020-11-29                  | Wensen Lu         |
-| 2020-12-13                  | William Hsiao     |
-| 2020-12-20                  | Lucas Peng        |
+| Topic                       | Date (PDT)                      |     Presenter     |
+|:----------------------------|:--------------------------------|:------------------|
+| Topic 1                     | 2020-10-18                      | Jason Horng       |
+| Topic 2                     | 2020-11-01 **(Japan +1d 1:00)** | Yen-Yung Chang    |
+| Topic 3                     | 2020-11-15                      | Ted Chang         |
+| Topic 4                     | 2020-11-29                      | Wensen Lu         |
+| Topic 5                     | 2020-12-13                      | William Hsiao     |
+| Topic 6                     | 2020-12-20                      | Lucas Peng        |
